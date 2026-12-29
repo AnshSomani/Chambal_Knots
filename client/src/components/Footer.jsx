@@ -52,7 +52,12 @@ export function Footer() {
             </li>
             <li className="flex items-center gap-2">
               <Mail className="h-4 w-4 shrink-0 text-terracotta-light" />
-              orders@chambalknots.in
+              <a
+                href="mailto:amitasomani11@gmail.com"
+                className="transition hover:text-white hover:underline"
+              >
+                amitasomani11@gmail.com
+              </a>
             </li>
             <li className="text-xs text-linen/55">
               Ships pan-India · Gentle cold hand wash recommended
